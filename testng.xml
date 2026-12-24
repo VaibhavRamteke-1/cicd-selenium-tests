@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Java Application Test Suite">
+
+    <test name="Application Tests">
+
+        <classes>
+            <class name="com.company.tests.HomePageTest"/>
+        </classes>
+
+    </test>
+
+</suite>
